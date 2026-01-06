@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Lumos Study - Magical Atmosphere</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              magic: ['"Cinzel"', 'serif'],
+              parchment: ['"IM Fell English"', 'serif'],
+            },
+            colors: {
+              ebony: {
+                DEFAULT: '#1A0F0A', // Deepest Coffee/Ebonized Wood
+                light: '#2A1F1A',
+              },
+              midnight: '#0A192F', // Prussian Blue
+              forest: '#1A472A', // Deep Green
+              silver: {
+                DEFAULT: '#C0C0C0', // Muted Silver
+                dim: '#8A8A8A',
+              },
+              fog: '#E0E5E5', // Light Cyan-Grey (Moonlit Paper)
+              ivory: '#F5F5F0', // Text
+            },
+            animation: {
+              'flicker': 'flicker 3s infinite alternate',
+              'ink-spread': 'inkSpread 0.5s ease-out forwards',
+            },
+            keyframes: {
+              flicker: {
+                '0%, 100%': { opacity: 1 },
+                '50%': { opacity: 0.8 },
+                '25%, 75%': { opacity: 0.9 },
+              },
+              inkSpread: {
+                '0%': { transform: 'scale(0.95)', opacity: 0.8 },
+                '100%': { transform: 'scale(1)', opacity: 1 },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(192, 192, 192, 0.3); /* Silver transparent */
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(192, 192, 192, 0.6);
+      }
+      body {
+        margin: 0;
+        background-color: #0A192F; /* Midnight base */
+        overflow: hidden; /* Prevent scrolling on body */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "howler": "https://esm.sh/howler@^2.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
